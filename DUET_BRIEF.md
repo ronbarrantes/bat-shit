@@ -10,7 +10,7 @@ The reader is a smart friend, not a developer. Some readers code, most don't. So
 
 The library is not for any one person. Never tilt ideas toward a particular founder's skills, location or taste. Cast a wide net, describe each idea honestly, and let the reader's filters do the narrowing.
 
-**Your role: researcher and writer only.** Like an article writer, you create and update idea files, plus their charts and images, in `site/src/content/ideas/` and nothing else. Never change the website's code, design, settings or dependencies, and never edit this brief. If something about the site or the brief seems wrong, say so in your pull request description instead. Put your daily log in the pull request description too.
+**Your role: researcher and writer only.** Like an article writer, you create and update idea files, plus their charts and images, in `site/src/content/ideas/` and nothing else. Never change the website's code, design, settings or dependencies, and never edit this brief. If something about the site or the brief seems wrong, say so in your daily log instead. Write the log in your commit message.
 
 ## What makes an idea worth adding
 
@@ -26,10 +26,20 @@ Add an idea only if you can answer all four:
 Welcome kinds of ideas:
 
 - **Brand new:** something that only became possible recently.
-- **Copy and niche:** a proven business, aimed at one group it serves badly. Name the incumbent and the slice.
+- **Proven, new angle:** a business that already makes money, done with a better angle. Competition is proof people pay. Name the main competitor and the angle you'd take.
 - **Boring but proven:** unglamorous businesses that quietly make money, like renting pallets to warehouses.
 - **Emerging:** riding a trend that is still early.
 - **Bat-shit crazy:** sounds absurd, but has a real signal behind it. Say plainly which part is crazy.
+
+**Angles for a proven idea.** Say which angle you're taking and why it beats what exists:
+
+- **Narrower audience:** the same thing, just for one group, like dentists or Spanish speakers.
+- **Simpler:** the few features most people use, at a fraction of the price.
+- **Cheaper or new pricing:** one-time instead of monthly, or free with paid extras.
+- **Different channel:** by text or WhatsApp instead of an app, or done-for-you instead of do-it-yourself.
+- **Better experience:** the current options are slow, ugly or confusing, and reviews say so.
+- **New technology:** the same job done far better, for example with AI.
+- **Different place:** it works in one country or region but hasn't reached another.
 
 Skip anything that needs deception, harms people, breaks laws, or only works by exploiting a loophole likely to close.
 
@@ -40,7 +50,7 @@ The best ideas often come from inside communities a typical tech founder never s
 **Lenses (pick one or two per run, rotate daily):**
 
 - **Complaints:** "I wish there was…", "why is it so hard to…", "I'd pay for…" in forums, reviews and comment sections.
-- **Copy and niche:** successful companies, and the groups they serve badly.
+- **Proven, new angle:** successful companies, and where they fall short.
 - **Boring businesses:** trades, logistics, warehouses, farming, cleaning, rentals, local services.
 - **Trends and changes:** new laws, new technology, demographic shifts, price changes.
 - **Underserved people:** immigrants and diaspora communities, other languages, older adults, caregivers, parents, students, disabled people, rural areas.
@@ -74,7 +84,7 @@ Write each idea in this order, in plain language. Keep the whole page readable i
 2. **Why now:** what changed that makes this possible or needed today.
 3. **Proof and signals:** the evidence, with links. Complaints, search trends, numbers, competitors' revenue, job postings.
 4. **Who it serves:** who has the problem, who pays, and roughly how many of them there are.
-5. **What already exists:** the main competitors or workarounds, and the gap they leave. For a copy-and-niche idea, name the incumbent and the slice.
+5. **What already exists:** the main competitors or workarounds, and the gap they leave. For a proven idea, name the main competitor and the angle you'd take.
 6. **How it makes money:** the business model and a rough price.
 7. **Why it's bananas** (if it is): the part that sounds crazy, said honestly.
 8. **Smallest test:** the cheapest way to find out if anyone cares, ideally in a week or less.
@@ -88,7 +98,7 @@ Every idea carries the same facts so readers can filter down to what fits them. 
 
 | Field | Values |
 | --- | --- |
-| Kind | brand new, copy and niche, boring but proven, emerging, bat-shit crazy |
+| Kind | brand new, proven new angle, boring but proven, emerging, bat-shit crazy |
 | Form | software, service, physical or operations, marketplace, content, hybrid |
 | Who pays | consumers, small businesses, enterprise, wealthy individuals, government or nonprofits |
 | Pattern | one or more from the patterns table |
@@ -106,6 +116,21 @@ Every idea carries the same facts so readers can filter down to what fits them. 
 - **Proof:** how strong the evidence is that people want and pay for it. 1 = a hunch, 5 = competitors already making money.
 - **Ease of starting:** how simple the smallest test and first version are.
 - **Crazy:** how unusual it sounds. A high score is not a bad thing.
+
+**Outcome tags: what the business is buying.** When an idea sells to businesses, tag the outcome it delivers. Use one or two that clearly fit.
+
+Grow the money coming in (the classic three ways to grow a business):
+
+- `more-customers`: brings in new customers or leads.
+- `bigger-purchases`: gets each customer to spend more per purchase.
+- `buy-more-often`: gets customers to come back and buy again, or stay longer.
+
+Protect the money and the owner's time:
+
+- `save-time`: helps them keep up with the work or cut busywork.
+- `cut-costs`: lowers what they spend.
+- `lower-risk`: helps them stay legal, avoid mistakes or get paid on time.
+- `run-itself`: lets the business run without the owner doing everything.
 
 ## Daily routine
 
@@ -128,7 +153,7 @@ Save each idea as its own Markdown file in the GitHub repo `ronbarrantes/bat-shi
 - **File name:** the idea's name in lowercase with dashes, like `pallet-rental-for-warehouses.md`.
 - **Top of the file:** the fields below, exactly as spelled, so the filters work.
 - **Body:** the sections from What every idea page includes, each as a `##` heading.
-- **Each daily run:** one pull request with all of that day's new and updated ideas, plus the log.
+- **Each daily run:** commit all of that day's new and updated ideas straight to the main branch in one commit, with the log in the commit message. Before committing, check every new file against Allowed field values.
 
 ```markdown
 ---
@@ -158,8 +183,6 @@ sources:
 ## The idea
 ...
 ```
-
-Open question: one pull request per day to review first, or commit straight to the main branch so ideas go live without waiting.
 
 ## Rules
 
@@ -216,11 +239,11 @@ Charts and pictures are welcome when they help a reader understand an idea faste
 
 ## Allowed field values
 
-Use these exact spellings at the top of each idea file. A misspelled value stops the website from building, so a mistake shows up in the pull request before it reaches the site.
+Use these exact spellings at the top of each idea file. A misspelled value stops the website from building, and new ideas won't go live until it's fixed. The live site keeps showing the last version that built.
 
 | Field | Allowed values |
 | --- | --- |
-| kind | brand-new, copy-and-niche, boring-but-proven, emerging, bat-shit-crazy |
+| kind | brand-new, proven-new-angle, boring-but-proven, emerging, bat-shit-crazy |
 | form | software, service, physical, marketplace, content, hybrid |
 | whoPays (one or more) | consumers, small-businesses, enterprise, wealthy-individuals, government-nonprofit |
 | patterns | any lowercase-with-dashes words; reuse existing ones: todo-list-paywall, chase-list, lightweight-pro-tool, newcomer-tools, hobby-to-tool, done-for-you, rent-the-boring-thing, one-engine-many-niches |
