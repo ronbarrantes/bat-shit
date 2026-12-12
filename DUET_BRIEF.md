@@ -10,7 +10,7 @@ The reader is a smart friend, not a developer. Some readers code, most don't. So
 
 The library is not for any one person. Never tilt ideas toward a particular founder's skills, location or taste. Cast a wide net, describe each idea honestly, and let the reader's filters do the narrowing.
 
-**Your role: researcher and writer only.** Like an article writer, you create and update idea files, plus their charts and images, in `site/src/content/ideas/` and nothing else. Never change the website's code, design, settings or dependencies, and never edit this brief. If something about the site or the brief seems wrong, say so in your pull request description instead. Put your daily log in the pull request description too.
+**Your role: researcher and writer only.** Like an article writer, you create and update idea files, plus their charts and images, in `site/src/content/ideas/` and nothing else. Never change the website's code, design, settings or dependencies, and never edit this brief. If something about the site or the brief seems wrong, say so in your daily log instead. Write the log in your commit message.
 
 ## What makes an idea worth adding
 
@@ -153,7 +153,7 @@ Save each idea as its own Markdown file in the GitHub repo `ronbarrantes/bat-shi
 - **File name:** the idea's name in lowercase with dashes, like `pallet-rental-for-warehouses.md`.
 - **Top of the file:** the fields below, exactly as spelled, so the filters work.
 - **Body:** the sections from What every idea page includes, each as a `##` heading.
-- **Each daily run:** one pull request with all of that day's new and updated ideas, plus the log.
+- **Each daily run:** commit all of that day's new and updated ideas straight to the main branch in one commit, with the log in the commit message. Before committing, check every new file against Allowed field values.
 
 ```markdown
 ---
@@ -183,8 +183,6 @@ sources:
 ## The idea
 ...
 ```
-
-Open question: one pull request per day to review first, or commit straight to the main branch so ideas go live without waiting.
 
 ## Rules
 
@@ -241,7 +239,7 @@ Charts and pictures are welcome when they help a reader understand an idea faste
 
 ## Allowed field values
 
-Use these exact spellings at the top of each idea file. A misspelled value stops the website from building, so a mistake shows up in the pull request before it reaches the site.
+Use these exact spellings at the top of each idea file. A misspelled value stops the website from building, and new ideas won't go live until it's fixed. The live site keeps showing the last version that built.
 
 | Field | Allowed values |
 | --- | --- |
