@@ -1,7 +1,7 @@
 ---
 title: "Hunting land leases for small and absentee landowners"
 oneLiner: "Match owners of 10 to 40 acres, and heirs who live far from their land, with vetted bowhunters who pay around $20 an acre or $1,200 a season, taking about a 25% cut for handling the lease, insurance and paperwork."
-kind: copy-and-niche
+kind: proven-new-angle
 form: marketplace
 whoPays: [consumers]
 patterns: [done-for-you]

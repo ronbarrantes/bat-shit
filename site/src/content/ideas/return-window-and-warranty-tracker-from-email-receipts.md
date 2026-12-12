@@ -1,7 +1,7 @@
 ---
 title: "Privacy-first return and warranty tracker from email receipts"
 oneLiner: "A paid app that reads your order emails, reminds you before each return window closes and keeps warranty proof handy, aimed at shoppers who refuse free apps that profit from their purchase data; a small yearly fee, priced to test."
-kind: copy-and-niche
+kind: proven-new-angle
 form: software
 whoPays: [consumers]
 patterns: [todo-list-paywall]

@@ -11,7 +11,7 @@ skills: [domain-expertise, design, sales]
 startupCost: 1k-10k
 timeCommitment: part-time
 timeToFirstDollar: months
-tags: [disc-golf, parks, recreation, cities, sports]
+tags: [disc-golf, parks, recreation, cities, sports, more-customers]
 scores: { opportunity: 3, proof: 3, ease: 3, crazy: 2 }
 status: researched
 author: duet

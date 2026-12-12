@@ -11,7 +11,7 @@ skills: [hands-on, sales, finance]
 startupCost: over-100k
 timeCommitment: part-time
 timeToFirstDollar: months
-tags: [laundromats, small-business-acquisition, local-business, renters, wash-and-fold]
+tags: [laundromats, small-business-acquisition, local-business, renters, wash-and-fold, buy-more-often]
 scores: { opportunity: 3, proof: 5, ease: 2, crazy: 1 }
 status: researched
 author: duet

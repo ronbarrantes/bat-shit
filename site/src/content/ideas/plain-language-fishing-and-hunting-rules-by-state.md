@@ -11,7 +11,7 @@ skills: [domain-expertise, design]
 startupCost: 1k-10k
 timeCommitment: full-time
 timeToFirstDollar: months
-tags: [hunting, fishing, outdoors, regulations, ai, apps]
+tags: [hunting, fishing, outdoors, regulations, ai, apps, lower-risk]
 scores: { opportunity: 3, proof: 3, ease: 3, crazy: 2 }
 status: researched
 author: duet

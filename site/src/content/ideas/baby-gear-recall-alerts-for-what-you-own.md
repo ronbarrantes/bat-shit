@@ -11,7 +11,7 @@ skills: [design, marketing]
 startupCost: 1k-10k
 timeCommitment: nights-weekends
 timeToFirstDollar: months
-tags: [parents, babies, product-safety, recalls, secondhand]
+tags: [parents, babies, product-safety, recalls, secondhand, lower-risk]
 scores: { opportunity: 3, proof: 3, ease: 4, crazy: 1 }
 status: researched
 author: duet

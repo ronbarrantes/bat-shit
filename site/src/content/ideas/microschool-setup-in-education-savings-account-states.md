@@ -11,7 +11,7 @@ skills: [domain-expertise, sales]
 startupCost: under-1k
 timeCommitment: part-time
 timeToFirstDollar: weeks
-tags: [education, microschools, school-choice, parents, homeschool]
+tags: [education, microschools, school-choice, parents, homeschool, save-time, lower-risk]
 scores: { opportunity: 4, proof: 4, ease: 4, crazy: 2 }
 status: researched
 author: duet

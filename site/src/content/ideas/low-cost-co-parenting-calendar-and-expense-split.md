@@ -1,7 +1,7 @@
 ---
 title: "Lower-cost co-parenting calendar and expense split"
 oneLiner: "Separated parents who get along pay about $3 to $5 a month per family for one shared kid calendar and a fair way to split costs, instead of $110 to $300 per parent per year for court-grade apps."
-kind: copy-and-niche
+kind: proven-new-angle
 form: software
 whoPays: [consumers]
 patterns: [lightweight-pro-tool]

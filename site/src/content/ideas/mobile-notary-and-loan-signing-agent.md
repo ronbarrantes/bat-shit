@@ -11,7 +11,7 @@ skills: [licensing, sales, domain-expertise]
 startupCost: under-1k
 timeCommitment: part-time
 timeToFirstDollar: weeks
-tags: [notary, mortgages, real-estate, title-companies, side-hustle, local-business]
+tags: [notary, mortgages, real-estate, title-companies, side-hustle, local-business, save-time]
 scores: { opportunity: 3, proof: 5, ease: 4, crazy: 1 }
 status: researched
 author: duet

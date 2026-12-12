@@ -1,7 +1,7 @@
 ---
 title: "Adaptive clothing alterations for disabled people"
 oneLiner: "Disabled people and their families pay a tailor to change everyday clothes they already like (magnets for buttons, side zips, a higher back for sitting) instead of buying from the small adaptive-clothing catalogs."
-kind: copy-and-niche
+kind: proven-new-angle
 form: service
 whoPays: [consumers]
 patterns: [done-for-you]

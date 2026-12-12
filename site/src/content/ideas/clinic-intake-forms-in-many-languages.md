@@ -1,7 +1,7 @@
 ---
 title: "Clinic intake forms in many languages"
 oneLiner: "Small clinics, dentists and community health centers pay about $50 to $150 a month for patient check-in forms that show up in the patient's own language and come back to staff in English."
-kind: copy-and-niche
+kind: proven-new-angle
 form: software
 whoPays: [small-businesses, government-nonprofit]
 patterns: [lightweight-pro-tool, newcomer-tools]
@@ -11,7 +11,7 @@ skills: [sales, domain-expertise, translation]
 startupCost: 10k-100k
 timeCommitment: full-time
 timeToFirstDollar: months
-tags: [healthcare, clinics, immigrants, translation, language-access, forms]
+tags: [healthcare, clinics, immigrants, translation, language-access, forms, save-time, lower-risk]
 scores: { opportunity: 4, proof: 3, ease: 2, crazy: 1 }
 status: researched
 author: duet

@@ -11,7 +11,7 @@ skills: [hands-on, sales, licensing]
 startupCost: over-100k
 timeCommitment: full-time
 timeToFirstDollar: months
-tags: [pets, pet-loss, end-of-life, veterinary, green-burial]
+tags: [pets, pet-loss, end-of-life, veterinary, green-burial, bigger-purchases]
 scores: { opportunity: 3, proof: 4, ease: 2, crazy: 3 }
 status: researched
 author: duet

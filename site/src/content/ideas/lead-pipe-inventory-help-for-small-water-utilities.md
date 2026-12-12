@@ -11,7 +11,7 @@ skills: [sales, domain-expertise]
 startupCost: 1k-10k
 timeCommitment: full-time
 timeToFirstDollar: months
-tags: [water-utilities, lead-pipes, compliance, small-towns, rural, government]
+tags: [water-utilities, lead-pipes, compliance, small-towns, rural, government, lower-risk, save-time]
 scores: { opportunity: 4, proof: 4, ease: 2, crazy: 2 }
 status: researched
 author: duet

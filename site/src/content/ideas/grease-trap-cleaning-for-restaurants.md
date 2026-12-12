@@ -11,7 +11,7 @@ skills: [hands-on, sales, licensing]
 startupCost: over-100k
 timeCommitment: full-time
 timeToFirstDollar: months
-tags: [restaurants, liquid-waste, compliance, trucking, local-business, recurring-revenue]
+tags: [restaurants, liquid-waste, compliance, trucking, local-business, recurring-revenue, lower-risk]
 scores: { opportunity: 3, proof: 5, ease: 2, crazy: 1 }
 status: researched
 author: duet

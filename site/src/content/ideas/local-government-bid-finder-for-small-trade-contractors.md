@@ -1,7 +1,7 @@
 ---
 title: "Local government bid finder for small trade contractors"
 oneLiner: "Small landscapers, painters, cleaners and roofers would pay an estimated $30 to $80 a month for a daily list of city, county and school district jobs in their trade and driving range, in plain English, instead of checking dozens of government websites."
-kind: copy-and-niche
+kind: proven-new-angle
 form: software
 whoPays: [small-businesses]
 patterns: [lightweight-pro-tool, one-engine-many-niches]
@@ -11,7 +11,7 @@ skills: [sales, domain-expertise]
 startupCost: 1k-10k
 timeCommitment: full-time
 timeToFirstDollar: months
-tags: [government-contracts, contractors, trades, procurement, small-business]
+tags: [government-contracts, contractors, trades, procurement, small-business, more-customers]
 scores: { opportunity: 3, proof: 4, ease: 2, crazy: 1 }
 status: researched
 author: duet

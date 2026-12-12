@@ -11,7 +11,7 @@ skills: [licensing, domain-expertise, hands-on]
 startupCost: 10k-100k
 timeCommitment: full-time
 timeToFirstDollar: months
-tags: [veterinary, livestock, cattle, horses, rural, agriculture]
+tags: [veterinary, livestock, cattle, horses, rural, agriculture, lower-risk]
 scores: { opportunity: 4, proof: 4, ease: 1, crazy: 1 }
 status: researched
 author: duet

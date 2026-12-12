@@ -1,7 +1,7 @@
 ---
 title: "Grant tracker for volunteer-run nonprofits"
 oneLiner: "All-volunteer groups like PTAs, food pantries and youth leagues pay about $10 to $20 a month for one place that keeps grant deadlines, reports and funder history, so nothing is lost when the volunteer who handled grants moves on."
-kind: copy-and-niche
+kind: proven-new-angle
 form: software
 whoPays: [government-nonprofit]
 patterns: [lightweight-pro-tool, chase-list]
@@ -11,7 +11,7 @@ skills: [sales, domain-expertise]
 startupCost: under-1k
 timeCommitment: nights-weekends
 timeToFirstDollar: months
-tags: [nonprofits, grants, volunteers, fundraising]
+tags: [nonprofits, grants, volunteers, fundraising, save-time]
 scores: { opportunity: 3, proof: 3, ease: 4, crazy: 1 }
 status: researched
 author: duet
