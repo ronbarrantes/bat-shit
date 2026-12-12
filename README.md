@@ -1,24 +1,17 @@
 # bat-shit
 
-A dumping ground for ideas that are crazy enough that they might actually be good.
+A public library of business ideas: boring, brand new and completely bananas, each with why it might work, who it serves and how to start.
 
-## Rules
+## How it works
 
-1. **No idea is too dumb to write down.** Judging happens later, if ever.
-2. **No constraints at capture time.** Not the stack, not the budget, not "is this AI-dependent." Constraints get applied when an idea graduates, not when it's born.
-3. **Every idea gets a smallest test.** The cheapest way to find out if anyone cares, ideally in a weekend or less.
-4. **Ideas can graduate.** When one keeps nagging you, give it its own folder or repo.
+- **Ideas** live in [`site/src/content/ideas/`](site/src/content/ideas), one Markdown file each.
+- **Duet** researches and adds ideas daily, following [DUET_BRIEF.md](DUET_BRIEF.md).
+- **The website** in [`site/`](site) is built with Astro and lists every idea with filters. On Vercel, set the project's Root Directory to `site`.
 
-## Format
+## Run the site locally
 
-Ideas live in [IDEAS.md](IDEAS.md). Copy this block for a new one:
-
-```markdown
-### Name
-
-**One-liner:** What it is in one sentence.
-**Why it might work:** The real pain or trend behind it.
-**Why it's bat-shit:** The part that sounds unhinged.
-**Smallest test:** The cheapest way to find out.
-**Crazy / Could-be-good:** 🦇🦇🦇 / ⭐⭐⭐ (1–5 each)
+```bash
+cd site
+npm install
+npm run dev
 ```
