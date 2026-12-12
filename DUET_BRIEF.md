@@ -57,11 +57,11 @@ Many good ideas follow a repeatable shape. Tag each idea with its pattern so rea
 
 | Pattern | What it means | Example |
 | --- | --- | --- |
-| To-do list with a paywall | One repeated workflow an industry pays to have handled | Collecting client documents for bookkeepers |
+| To-do list with a paywall | One repeated workflow an industry pays to have handled | Booking and reminders for dog groomers |
 | Chase list | Collecting things from many people and showing what's missing | Lien waivers from subcontractors |
-| Lightweight pro tool | A simple, focused version of a bloated professional tool | A tiny music app instead of a full studio suite |
-| Newcomer tools | Help for people facing a new country, language or system | Citizenship test study app |
-| Hobby to tool | Builders who are also the users | Software for drone or 3D printing hobbyists |
+| Lightweight pro tool | A simple, focused version of a bloated professional tool | A simple video editor just for real estate agents |
+| Newcomer tools | Help for people facing a new country, language or system | Help filling out government forms in your own language |
+| Hobby to tool | Builders who are also the users | Trip planning for fishing guides, built by a fishing guide |
 | Done-for-you service | Setting a system up for people who fear the technology | Setting up AI assistants for small firms |
 | Rent the boring thing | Renting equipment a business needs but doesn't want to own | Pallets for warehouses |
 | One engine, many niches | One product reused with different names for different industries | The same request tool for lawyers, landlords and coaches |
