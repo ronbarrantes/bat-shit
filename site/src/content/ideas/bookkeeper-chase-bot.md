@@ -1,7 +1,7 @@
 ---
 title: "Bookkeeper Chase-Bot"
 oneLiner: "Texts small-business clients to chase missing receipts and documents, accepts photos, and files them where the bookkeeper wants."
-kind: copy-and-niche
+kind: proven-new-angle
 form: software
 whoPays: [small-businesses]
 patterns: [chase-list, todo-list-paywall]

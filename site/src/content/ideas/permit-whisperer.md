@@ -1,7 +1,7 @@
 ---
 title: "Permit Whisperer"
 oneLiner: "Tracks building permit statuses across every municipality a builder works in and pings them when something moves or stalls."
-kind: copy-and-niche
+kind: proven-new-angle
 form: software
 whoPays: [small-businesses]
 patterns: [chase-list]

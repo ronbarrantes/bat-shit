@@ -2,7 +2,7 @@
 export const LABELS: Record<string, Record<string, string>> = {
   kind: {
     "brand-new": "Brand new",
-    "copy-and-niche": "Copy and niche",
+    "proven-new-angle": "Proven, new angle",
     "boring-but-proven": "Boring but proven",
     emerging: "Emerging",
     "bat-shit-crazy": "Bat-shit crazy",
