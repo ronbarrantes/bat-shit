@@ -107,11 +107,20 @@ Every idea carries the same facts so readers can filter down to what fits them. 
 - **Ease of starting:** how simple the smallest test and first version are.
 - **Crazy:** how unusual it sounds. A high score is not a bad thing.
 
-**Business stage tags.** When an idea sells to businesses, add one of these tags if it clearly fits the problem the customer is feeling right now (not how big they are):
+**Outcome tags: what the business is buying.** When an idea sells to businesses, tag the outcome it delivers. Use one or two that clearly fit.
 
-- `get-customers`: they need more customers or leads.
-- `keep-up`: they have customers but can't handle the work.
-- `run-itself`: they want the business to run without the owner doing everything.
+Grow the money coming in (the classic three ways to grow a business):
+
+- `more-customers`: brings in new customers or leads.
+- `bigger-purchases`: gets each customer to spend more per purchase.
+- `buy-more-often`: gets customers to come back and buy again, or stay longer.
+
+Protect the money and the owner's time:
+
+- `save-time`: helps them keep up with the work or cut busywork.
+- `cut-costs`: lowers what they spend.
+- `lower-risk`: helps them stay legal, avoid mistakes or get paid on time.
+- `run-itself`: lets the business run without the owner doing everything.
 
 ## Daily routine
 
