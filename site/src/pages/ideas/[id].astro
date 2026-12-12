@@ -1,0 +1,169 @@
+---
+import { getCollection, render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import { label } from "../../lib/labels";
+
+export async function getStaticPaths() {
+  const ideas = await getCollection("ideas");
+  return ideas.map((idea) => ({ params: { id: idea.id }, props: { idea } }));
+}
+
+const { idea } = Astro.props;
+const d = idea.data;
+const { Content } = await render(idea);
+
+const facts = [
+  ["Kind", label("kind", d.kind)],
+  ["Form", label("form", d.form)],
+  ["Who pays", d.whoPays.map((w) => label("whoPays", w)).join(", ")],
+  ["Team", label("teamSize", d.teamSize)],
+  ["Coding", label("coding", d.coding)],
+  ["Other skills", d.skills.join(", ") || "—"],
+  ["Startup cost", label("startupCost", d.startupCost)],
+  ["Time", label("timeCommitment", d.timeCommitment)],
+  ["First dollar", label("timeToFirstDollar", d.timeToFirstDollar)],
+];
+const scores = [
+  ["Opportunity", d.scores.opportunity],
+  ["Proof", d.scores.proof],
+  ["Ease of starting", d.scores.ease],
+  ["Crazy", d.scores.crazy],
+] as const;
+const day = (date: Date) => date.toISOString().slice(0, 10);
+---
+
+<Base title={`${d.title} · bat-shit`} description={d.oneLiner}>
+  <p><a href="/">← All ideas</a></p>
+  <h1>{d.title}</h1>
+  <p class="lead">{d.oneLiner}</p>
+
+  <div class="tags">
+    {d.patterns.map((p) => <span class="chip">{p}</span>)}
+    {d.tags.map((t) => <span class="chip">#{t}</span>)}
+  </div>
+
+  <div class="panels">
+    <dl class="panel">
+      {
+        facts.map(([k, v]) => (
+          <div>
+            <dt>{k}</dt>
+            <dd>{v}</dd>
+          </div>
+        ))
+      }
+    </dl>
+    <dl class="panel">
+      {
+        scores.map(([k, v]) => (
+          <div>
+            <dt>{k}</dt>
+            <dd>
+              <span class="bar" style={`--v:${v}`} /> {v}/5
+            </dd>
+          </div>
+        ))
+      }
+    </dl>
+  </div>
+
+  <article>
+    <Content />
+  </article>
+
+  {
+    d.sources.length > 0 && (
+      <section>
+        <h2>Sources</h2>
+        <ul>
+          {d.sources.map((s) => (
+            <li>
+              <a href={s} rel="nofollow noopener" target="_blank">
+                {s}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  <p class="footer">
+    Added {day(d.added)} · updated {day(d.updated)} · by {d.author}{d.submittedBy && `, suggested by ${d.submittedBy}`}
+  </p>
+</Base>
+
+<style>
+  h1 {
+    font-size: clamp(1.8rem, 5vw, 2.4rem);
+    margin: 0.5rem 0 0.25rem;
+  }
+  .lead {
+    color: var(--quiet);
+    font-size: 1.1rem;
+    max-width: 42rem;
+  }
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 1rem 0;
+  }
+  .panels {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0;
+  }
+  .panel {
+    margin: 0;
+    padding: 1rem 1.1rem;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .panel div {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.3rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .panel div:last-child {
+    border-bottom: 0;
+  }
+  dt {
+    color: var(--quiet);
+  }
+  dd {
+    margin: 0;
+    text-align: right;
+  }
+  .bar {
+    display: inline-block;
+    width: 5rem;
+    height: 0.45rem;
+    border-radius: 999px;
+    vertical-align: middle;
+    background: linear-gradient(
+      to right,
+      var(--accent) calc(var(--v) * 20%),
+      var(--line) calc(var(--v) * 20%)
+    );
+  }
+  article {
+    max-width: 42rem;
+  }
+  article :global(blockquote) {
+    margin: 0;
+    padding: 0.6rem 1rem;
+    border-left: 3px solid var(--accent);
+    background: var(--panel);
+    color: var(--quiet);
+  }
+  .footer {
+    color: var(--quiet);
+    font-size: 0.85rem;
+    margin-top: 3rem;
+  }
+</style>
