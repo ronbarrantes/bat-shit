@@ -7,7 +7,7 @@ import { z } from "astro/zod";
 // ("Allowed field values"). A misspelled value fails the build on purpose,
 // so a bad file shows up in the pull request's Vercel preview, not on the site.
 
-export const KINDS = ["brand-new", "copy-and-niche", "boring-but-proven", "emerging", "bat-shit-crazy"] as const;
+export const KINDS = ["brand-new", "proven-new-angle", "boring-but-proven", "emerging", "bat-shit-crazy"] as const;
 export const FORMS = ["software", "service", "physical", "marketplace", "content", "hybrid"] as const;
 export const PAYERS = ["consumers", "small-businesses", "enterprise", "wealthy-individuals", "government-nonprofit"] as const;
 export const TEAM_SIZES = ["solo", "small-team", "big-team"] as const;
@@ -23,7 +23,10 @@ const ideas = defineCollection({
   schema: z.object({
     title: z.string(),
     oneLiner: z.string(),
-    kind: z.enum(KINDS),
+    // "copy-and-niche" is the old name for "proven-new-angle"; still accepted so older files keep building.
+    kind: z
+      .enum([...KINDS, "copy-and-niche"])
+      .transform((k) => (k === "copy-and-niche" ? "proven-new-angle" : k)),
     form: z.enum(FORMS),
     whoPays: z.array(z.enum(PAYERS)).min(1),
     // Free text so Duet can add new patterns as it finds them.

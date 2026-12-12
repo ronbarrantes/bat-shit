@@ -1,7 +1,7 @@
 ---
 title: "Side-Project Life Support"
 oneLiner: "Watches all your side projects for slow deaths: paused databases, expiring domains, dying TLS certs, free tiers changing, API keys with auto-recharge quietly running."
-kind: copy-and-niche
+kind: proven-new-angle
 form: software
 whoPays: [consumers]
 patterns: []
