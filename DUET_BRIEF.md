@@ -107,6 +107,12 @@ Every idea carries the same facts so readers can filter down to what fits them. 
 - **Ease of starting:** how simple the smallest test and first version are.
 - **Crazy:** how unusual it sounds. A high score is not a bad thing.
 
+**Business stage tags.** When an idea sells to businesses, add one of these tags if it clearly fits the problem the customer is feeling right now (not how big they are):
+
+- `get-customers`: they need more customers or leads.
+- `keep-up`: they have customers but can't handle the work.
+- `run-itself`: they want the business to run without the owner doing everything.
+
 ## Daily routine
 
 Run once a day. Depth beats volume: two well-researched ideas are worth more than ten thin ones.
