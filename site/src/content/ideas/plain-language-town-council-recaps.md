@@ -1,7 +1,7 @@
 ---
 title: "Plain-language town council recaps"
 oneLiner: "A weekly email that tells residents of small towns with no local paper what their council decided, paid for by readers at about $5 a month and by local businesses that want alerts."
-kind: copy-and-niche
+kind: proven-new-angle
 form: content
 whoPays: [consumers, small-businesses]
 patterns: [one-engine-many-niches]
@@ -11,7 +11,7 @@ skills: [writing, sales, local-knowledge]
 startupCost: under-1k
 timeCommitment: part-time
 timeToFirstDollar: months
-tags: [local-news, local-government, newsletters, rural, news-deserts]
+tags: [local-news, local-government, newsletters, rural, news-deserts, save-time]
 scores: { opportunity: 3, proof: 3, ease: 4, crazy: 2 }
 status: researched
 author: duet

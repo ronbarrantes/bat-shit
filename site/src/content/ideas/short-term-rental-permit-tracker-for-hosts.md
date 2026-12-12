@@ -11,7 +11,7 @@ skills: [domain-expertise, sales]
 startupCost: under-1k
 timeCommitment: part-time
 timeToFirstDollar: months
-tags: [short-term-rentals, airbnb, permits, local-government, compliance]
+tags: [short-term-rentals, airbnb, permits, local-government, compliance, lower-risk]
 scores: { opportunity: 3, proof: 3, ease: 3, crazy: 1 }
 status: researched
 author: duet

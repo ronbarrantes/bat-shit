@@ -11,7 +11,7 @@ skills: [design, domain-expertise]
 startupCost: 1k-10k
 timeCommitment: nights-weekends
 timeToFirstDollar: months
-tags: [board-games, hobbies, ai, mobile-apps, cafes]
+tags: [board-games, hobbies, ai, mobile-apps, cafes, save-time]
 scores: { opportunity: 2, proof: 2, ease: 3, crazy: 2 }
 status: researched
 author: duet

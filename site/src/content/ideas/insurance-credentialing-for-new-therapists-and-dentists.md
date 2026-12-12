@@ -11,7 +11,7 @@ skills: [domain-expertise, sales]
 startupCost: under-1k
 timeCommitment: part-time
 timeToFirstDollar: weeks
-tags: [healthcare, therapists, dentists, insurance, paperwork]
+tags: [healthcare, therapists, dentists, insurance, paperwork, more-customers, save-time]
 scores: { opportunity: 4, proof: 5, ease: 4, crazy: 1 }
 status: researched
 author: duet

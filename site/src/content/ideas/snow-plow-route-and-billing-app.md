@@ -1,7 +1,7 @@
 ---
 title: "Snow plow route and billing app for solo plow operators"
 oneLiner: "A phone app that a one-truck plow operator pays about $20 to $40 a month for, which logs each driveway with a timestamped photo and sends the per-push invoices when the storm ends."
-kind: copy-and-niche
+kind: proven-new-angle
 form: software
 whoPays: [small-businesses]
 patterns: [lightweight-pro-tool, todo-list-paywall]
@@ -11,7 +11,7 @@ skills: [domain-expertise, sales]
 startupCost: 1k-10k
 timeCommitment: part-time
 timeToFirstDollar: months
-tags: [snow-removal, trades, invoicing, field-service, seasonal]
+tags: [snow-removal, trades, invoicing, field-service, seasonal, save-time, lower-risk]
 scores: { opportunity: 3, proof: 4, ease: 2, crazy: 1 }
 status: researched
 author: duet

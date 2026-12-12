@@ -1,7 +1,7 @@
 ---
 title: "Senior tech help at home"
 oneLiner: "Patient, repeat home visits that help older adults use their phones, TVs and computers and spot scams, paid by them or their grown kids at about $75 to $120 an hour or a monthly plan."
-kind: copy-and-niche
+kind: proven-new-angle
 form: service
 whoPays: [consumers]
 patterns: [done-for-you]

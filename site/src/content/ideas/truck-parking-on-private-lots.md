@@ -1,7 +1,7 @@
 ---
 title: "Monthly truck parking on private lots"
 oneLiner: "Sign up landowners with empty gravel and paved lots near cities that ban trucks on home streets, and rent the spaces to local truck drivers for about $150 to $500 a month each."
-kind: copy-and-niche
+kind: proven-new-angle
 form: marketplace
 whoPays: [small-businesses, consumers]
 patterns: [rent-the-boring-thing, done-for-you]
@@ -11,7 +11,7 @@ skills: [sales, local-knowledge, hands-on]
 startupCost: 1k-10k
 timeCommitment: part-time
 timeToFirstDollar: weeks
-tags: [trucking, parking, logistics, real-estate, zoning]
+tags: [trucking, parking, logistics, real-estate, zoning, lower-risk]
 scores: { opportunity: 4, proof: 4, ease: 3, crazy: 2 }
 status: researched
 author: duet

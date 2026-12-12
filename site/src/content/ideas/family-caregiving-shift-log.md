@@ -1,7 +1,7 @@
 ---
 title: "Shift log and care calendar for families sharing care of a parent"
 oneLiner: "Siblings who take turns caring for an aging parent pay about $10 to $15 a month for one app that shows who's on next, what happened last shift, and who has done how much."
-kind: copy-and-niche
+kind: proven-new-angle
 form: software
 whoPays: [consumers, small-businesses]
 patterns: [chase-list, lightweight-pro-tool]
@@ -11,7 +11,7 @@ skills: [design, domain-expertise]
 startupCost: 1k-10k
 timeCommitment: part-time
 timeToFirstDollar: months
-tags: [caregivers, older-adults, families, dementia, scheduling]
+tags: [caregivers, older-adults, families, dementia, scheduling, save-time]
 scores: { opportunity: 4, proof: 3, ease: 3, crazy: 1 }
 status: researched
 author: duet

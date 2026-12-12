@@ -11,7 +11,7 @@ skills: [domain-expertise, design]
 startupCost: under-1k
 timeCommitment: part-time
 timeToFirstDollar: months
-tags: [food, home-bakers, cottage-food, labels, state-laws]
+tags: [food, home-bakers, cottage-food, labels, state-laws, lower-risk]
 scores: { opportunity: 3, proof: 3, ease: 3, crazy: 2 }
 status: researched
 author: duet

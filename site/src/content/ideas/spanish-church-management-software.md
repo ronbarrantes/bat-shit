@@ -1,7 +1,7 @@
 ---
 title: "Spanish-first church software for small Hispanic churches"
 oneLiner: "A phone-first, Spanish-first tool that lets a small immigrant-led church track members, count the Sunday offering and send year-end giving letters, for about $20 to $30 a month."
-kind: copy-and-niche
+kind: proven-new-angle
 form: software
 whoPays: [government-nonprofit]
 patterns: [lightweight-pro-tool, newcomer-tools]
@@ -11,7 +11,7 @@ skills: [spanish, sales, domain-expertise]
 startupCost: 1k-10k
 timeCommitment: part-time
 timeToFirstDollar: months
-tags: [churches, spanish, immigrants, nonprofits, whatsapp]
+tags: [churches, spanish, immigrants, nonprofits, whatsapp, save-time]
 scores: { opportunity: 3, proof: 3, ease: 3, crazy: 1 }
 status: researched
 author: duet

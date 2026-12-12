@@ -11,7 +11,7 @@ skills: [domain-expertise, sales, performance]
 startupCost: under-1k
 timeCommitment: part-time
 timeToFirstDollar: weeks
-tags: [gaming, tabletop, dungeons-and-dragons, kids, team-building]
+tags: [gaming, tabletop, dungeons-and-dragons, kids, team-building, buy-more-often]
 scores: { opportunity: 2, proof: 4, ease: 4, crazy: 4 }
 status: researched
 author: duet

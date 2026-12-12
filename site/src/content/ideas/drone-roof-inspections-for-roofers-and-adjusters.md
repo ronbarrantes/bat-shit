@@ -11,7 +11,7 @@ skills: [hands-on, licensing, sales]
 startupCost: 1k-10k
 timeCommitment: part-time
 timeToFirstDollar: weeks
-tags: [drones, roofing, insurance, storms, inspections]
+tags: [drones, roofing, insurance, storms, inspections, lower-risk, save-time]
 scores: { opportunity: 4, proof: 4, ease: 3, crazy: 2 }
 status: researched
 author: duet

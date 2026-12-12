@@ -11,7 +11,7 @@ skills: [hands-on, animal-care, sales]
 startupCost: 10k-100k
 timeCommitment: full-time
 timeToFirstDollar: months
-tags: [farming, wildfire, landscaping, livestock, vegetation-management]
+tags: [farming, wildfire, landscaping, livestock, vegetation-management, lower-risk, cut-costs]
 scores: { opportunity: 3, proof: 4, ease: 2, crazy: 4 }
 status: researched
 author: duet

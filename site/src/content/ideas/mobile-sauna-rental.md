@@ -11,7 +11,7 @@ skills: [hands-on, sales]
 startupCost: 10k-100k
 timeCommitment: part-time
 timeToFirstDollar: months
-tags: [wellness, sauna, rentals, events, vacation-rentals]
+tags: [wellness, sauna, rentals, events, vacation-rentals, bigger-purchases]
 scores: { opportunity: 3, proof: 4, ease: 2, crazy: 3 }
 status: researched
 author: duet

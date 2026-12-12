@@ -1,7 +1,7 @@
 ---
 title: "Insurance certificate (COI) tracking for small property managers"
 oneLiner: "A simple tool that collects proof of insurance from every plumber, landscaper and handyman a small property manager hires and chases them before it expires, for about $29 to $79 a month."
-kind: copy-and-niche
+kind: proven-new-angle
 form: software
 whoPays: [small-businesses]
 patterns: [chase-list, lightweight-pro-tool]
@@ -11,7 +11,7 @@ skills: [sales, domain-expertise]
 startupCost: under-1k
 timeCommitment: part-time
 timeToFirstDollar: months
-tags: [property-management, insurance, vendors, compliance, real-estate]
+tags: [property-management, insurance, vendors, compliance, real-estate, lower-risk, save-time]
 scores: { opportunity: 3, proof: 3, ease: 3, crazy: 1 }
 status: researched
 author: duet

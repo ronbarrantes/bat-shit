@@ -11,7 +11,7 @@ skills: [sales, hands-on]
 startupCost: 10k-100k
 timeCommitment: part-time
 timeToFirstDollar: weeks
-tags: [home-services, trash, pressure-washing, subscription, local-business]
+tags: [home-services, trash, pressure-washing, subscription, local-business, run-itself]
 scores: { opportunity: 3, proof: 4, ease: 3, crazy: 2 }
 status: researched
 author: duet

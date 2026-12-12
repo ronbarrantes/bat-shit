@@ -1,7 +1,7 @@
 ---
 title: "Certified translation for immigration paperwork"
 oneLiner: "Certified English translations of birth, marriage and police records for immigration filings in languages the big online shops serve thinly, sold to families and immigration law offices at about $25 to $50 a page."
-kind: copy-and-niche
+kind: proven-new-angle
 form: service
 whoPays: [consumers, small-businesses, government-nonprofit]
 patterns: [newcomer-tools]
@@ -11,7 +11,7 @@ skills: [domain-expertise, languages, sales]
 startupCost: under-1k
 timeCommitment: part-time
 timeToFirstDollar: weeks
-tags: [immigrants, translation, immigration, languages, legal-services]
+tags: [immigrants, translation, immigration, languages, legal-services, lower-risk]
 scores: { opportunity: 3, proof: 4, ease: 4, crazy: 1 }
 status: researched
 author: duet
