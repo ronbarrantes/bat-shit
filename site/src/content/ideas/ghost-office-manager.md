@@ -1,7 +1,7 @@
 ---
 title: "Ghost Office Manager"
 oneLiner: "A fixed-monthly AI-plus-human office manager for 1–5 person firms that have no admin staff."
-kind: copy-and-niche
+kind: proven-new-angle
 form: service
 whoPays: [small-businesses]
 patterns: [done-for-you]
