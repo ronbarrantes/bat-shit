@@ -1,7 +1,7 @@
 ---
 title: "Spanish-language bookkeeping for Latino-owned small businesses"
 oneLiner: "Latino owners of construction crews, restaurants and cleaning companies pay about $250 to $500 a month for a bookkeeper who keeps their books and explains every number in Spanish."
-kind: copy-and-niche
+kind: proven-new-angle
 form: service
 whoPays: [small-businesses]
 patterns: [done-for-you, newcomer-tools]
@@ -11,7 +11,7 @@ skills: [domain-expertise, sales, spanish]
 startupCost: under-1k
 timeCommitment: part-time
 timeToFirstDollar: weeks
-tags: [accounting, bookkeeping, spanish, latino, immigrants, small-business]
+tags: [accounting, bookkeeping, spanish, latino, immigrants, small-business, save-time, lower-risk]
 scores: { opportunity: 4, proof: 3, ease: 4, crazy: 1 }
 status: researched
 author: duet

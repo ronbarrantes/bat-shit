@@ -11,7 +11,7 @@ skills: [hands-on, domain-expertise, sales]
 startupCost: 10k-100k
 timeCommitment: part-time
 timeToFirstDollar: months
-tags: [farming, bees, pollination, orchards, rural, property-tax]
+tags: [farming, bees, pollination, orchards, rural, property-tax, bigger-purchases, cut-costs]
 scores: { opportunity: 3, proof: 4, ease: 2, crazy: 2 }
 status: researched
 author: duet

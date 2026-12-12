@@ -11,7 +11,7 @@ skills: [hands-on, sales]
 startupCost: under-1k
 timeCommitment: part-time
 timeToFirstDollar: weeks
-tags: [pets, dogs, home-services, subscription, local-business]
+tags: [pets, dogs, home-services, subscription, local-business, run-itself]
 scores: { opportunity: 3, proof: 5, ease: 5, crazy: 2 }
 status: researched
 author: duet

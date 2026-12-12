@@ -11,7 +11,7 @@ skills: [design, languages, sales]
 startupCost: 1k-10k
 timeCommitment: part-time
 timeToFirstDollar: months
-tags: [immigrants, parents, schools, translation, languages, education]
+tags: [immigrants, parents, schools, translation, languages, education, save-time]
 scores: { opportunity: 4, proof: 3, ease: 3, crazy: 2 }
 status: researched
 author: duet

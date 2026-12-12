@@ -1,7 +1,7 @@
 ---
 title: "Move-out photos and deposit itemization for small landlords"
 oneLiner: "Landlords with one to ten rentals pay about $25 per move-out, or around $79 a year, for a phone app that lines up move-in and move-out photos, attaches receipts and builds the itemized deposit statement before the state deadline."
-kind: copy-and-niche
+kind: proven-new-angle
 form: software
 whoPays: [small-businesses, consumers]
 patterns: [lightweight-pro-tool, todo-list-paywall]
@@ -11,7 +11,7 @@ skills: [domain-expertise, sales]
 startupCost: 1k-10k
 timeCommitment: part-time
 timeToFirstDollar: months
-tags: [landlords, rentals, security-deposits, photos, property-management, compliance]
+tags: [landlords, rentals, security-deposits, photos, property-management, compliance, lower-risk, save-time]
 scores: { opportunity: 3, proof: 3, ease: 3, crazy: 1 }
 status: researched
 author: duet

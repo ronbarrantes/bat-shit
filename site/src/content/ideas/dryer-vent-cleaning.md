@@ -11,7 +11,7 @@ skills: [hands-on, sales]
 startupCost: 1k-10k
 timeCommitment: part-time
 timeToFirstDollar: weeks
-tags: [home-services, fire-safety, cleaning, property-management, local-business]
+tags: [home-services, fire-safety, cleaning, property-management, local-business, lower-risk]
 scores: { opportunity: 3, proof: 4, ease: 4, crazy: 1 }
 status: researched
 author: duet

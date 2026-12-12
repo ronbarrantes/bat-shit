@@ -1,7 +1,7 @@
 ---
 title: "Retro game console repair and upgrades"
 oneLiner: "Owners of old Nintendo, Sega and PlayStation systems pay about $50 to $150 a repair, and $130 or more for upgrades like modern screens and HDMI video, to a bench tech who knows old hardware."
-kind: copy-and-niche
+kind: proven-new-angle
 form: service
 whoPays: [consumers]
 patterns: [done-for-you]

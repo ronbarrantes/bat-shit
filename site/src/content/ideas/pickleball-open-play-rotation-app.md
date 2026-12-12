@@ -11,7 +11,7 @@ skills: [design, sales]
 startupCost: under-1k
 timeCommitment: nights-weekends
 timeToFirstDollar: months
-tags: [pickleball, sports, recreation, parks, clubs, scheduling]
+tags: [pickleball, sports, recreation, parks, clubs, scheduling, buy-more-often, save-time]
 scores: { opportunity: 3, proof: 3, ease: 3, crazy: 2 }
 status: researched
 author: duet

@@ -11,7 +11,7 @@ skills: [hands-on, domain-expertise, sales]
 startupCost: 1k-10k
 timeCommitment: part-time
 timeToFirstDollar: weeks
-tags: [electric-vehicles, used-cars, batteries, inspections, cars]
+tags: [electric-vehicles, used-cars, batteries, inspections, cars, lower-risk]
 scores: { opportunity: 3, proof: 3, ease: 3, crazy: 2 }
 status: researched
 author: duet

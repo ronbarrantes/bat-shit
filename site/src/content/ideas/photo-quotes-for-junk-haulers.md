@@ -11,7 +11,7 @@ skills: [domain-expertise, sales]
 startupCost: 1k-10k
 timeCommitment: full-time
 timeToFirstDollar: months
-tags: [junk-removal, trades, estimates, photos, home-services]
+tags: [junk-removal, trades, estimates, photos, home-services, more-customers, save-time]
 scores: { opportunity: 3, proof: 3, ease: 2, crazy: 2 }
 status: researched
 author: duet

@@ -11,7 +11,7 @@ skills: [domain-expertise, sales]
 startupCost: 1k-10k
 timeCommitment: full-time
 timeToFirstDollar: months
-tags: [accessibility, local-government, ada, compliance, pdf, disability]
+tags: [accessibility, local-government, ada, compliance, pdf, disability, lower-risk]
 scores: { opportunity: 4, proof: 4, ease: 3, crazy: 1 }
 status: researched
 author: duet

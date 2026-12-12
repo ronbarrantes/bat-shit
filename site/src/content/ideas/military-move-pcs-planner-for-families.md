@@ -1,7 +1,7 @@
 ---
 title: "Military move (PCS) planner for families"
 oneLiner: "A shared planner for military spouses running a move, free to start and about $30 per move for receipt tracking and reminders, with money also coming from housing and lender partners."
-kind: copy-and-niche
+kind: proven-new-angle
 form: software
 whoPays: [consumers, small-businesses]
 patterns: [todo-list-paywall]
@@ -11,7 +11,7 @@ skills: [domain-expertise, design]
 startupCost: under-1k
 timeCommitment: nights-weekends
 timeToFirstDollar: months
-tags: [military-families, moving, relocation, spouses, checklists]
+tags: [military-families, moving, relocation, spouses, checklists, save-time]
 scores: { opportunity: 3, proof: 2, ease: 3, crazy: 1 }
 status: researched
 author: duet

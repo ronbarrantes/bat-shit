@@ -1,7 +1,7 @@
 ---
 title: "Card grading triage and submission for people with a box of old cards"
 oneLiner: "People who inherit or dig up a box of trading cards pay about $3 to $5 a card for sorting and pre-screening, plus a markup on each card sent to a grading company, so they only pay to grade the cards that can earn it back."
-kind: copy-and-niche
+kind: proven-new-angle
 form: service
 whoPays: [consumers]
 patterns: [done-for-you]

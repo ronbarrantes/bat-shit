@@ -11,7 +11,7 @@ skills: [domain-expertise, design]
 startupCost: 1k-10k
 timeCommitment: full-time
 timeToFirstDollar: months
-tags: [health-care, medical-bills, consumers, insurance, medical-debt]
+tags: [health-care, medical-bills, consumers, insurance, medical-debt, cut-costs]
 scores: { opportunity: 4, proof: 4, ease: 3, crazy: 1 }
 status: researched
 author: duet

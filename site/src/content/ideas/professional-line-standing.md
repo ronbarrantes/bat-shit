@@ -11,7 +11,7 @@ skills: [sales, hands-on]
 startupCost: under-1k
 timeCommitment: part-time
 timeToFirstDollar: weeks
-tags: [errands, cities, events, legal, gig-work]
+tags: [errands, cities, events, legal, gig-work, save-time]
 scores: { opportunity: 2, proof: 4, ease: 4, crazy: 5 }
 status: researched
 author: duet

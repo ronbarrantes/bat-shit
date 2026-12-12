@@ -1,7 +1,7 @@
 ---
 title: "Business app for home daycare providers"
 oneLiner: "People who run a licensed daycare in their own home pay about $10 to $30 a month for a phone app that handles parent billing, food program meal logs and the home-use records they need at tax time, in English or Spanish."
-kind: copy-and-niche
+kind: proven-new-angle
 form: software
 whoPays: [small-businesses]
 patterns: [lightweight-pro-tool, todo-list-paywall]
@@ -11,7 +11,7 @@ skills: [domain-expertise, sales]
 startupCost: 10k-100k
 timeCommitment: full-time
 timeToFirstDollar: months
-tags: [child-care, home-business, spanish, taxes, food-program]
+tags: [child-care, home-business, spanish, taxes, food-program, save-time, lower-risk]
 scores: { opportunity: 3, proof: 4, ease: 2, crazy: 1 }
 status: researched
 author: duet
