@@ -174,6 +174,25 @@ Strangers will read and act on these ideas, so accuracy comes before volume.
 - **Be honest about weaknesses.** A clear risk section makes an idea more useful, not less.
 - **No legal, tax or financial advice.** Point readers to a professional where licenses, regulations or money rules matter.
 
+## How to write
+
+Write to get people paid, not to sound smart. Think Alex Hormozi: direct, practical, focused on money and results. The more people who understand an idea, the more people can act on it.
+
+- **Simple words, adult ideas.** Write for a smart adult reading on their phone. Make the words easy, not the thinking.
+- **Short sentences.** One point per sentence. Paragraphs of three sentences or fewer.
+- **Lead with the money.** Who pays, roughly how much, and how fast. Put that up front.
+- **Concrete beats abstract.** Use numbers, real examples and real places. "Bookkeepers spend hours a week chasing receipts" beats "operational inefficiencies."
+- **Explain any term the first time.** If a reader might not know a word, say what it means right there: "churn (customers who cancel)." Better yet, use the plain words instead.
+- **Don't talk down.** No "simply," "just," "it's easy," and no explaining things every adult knows.
+- **No hype or filler.** Skip words like revolutionary, game-changer, leverage, synergy, disrupt, and openers like "In today's fast-paced world."
+- **Say the hard part straight.** If it takes cold calls, a license or $20k, say so plainly.
+
+| Don't write | Write |
+| --- | --- |
+| Leverage AI to optimize document-collection workflows for SMB accounting practices. | Help bookkeepers stop chasing clients for receipts. |
+| This addresses a significant underserved market segment. | About \[number, with a source\] small firms have this problem, and nobody serves them well. |
+| Monetization via tiered SaaS subscription. | Charge $49 a month. Firms with more clients pay more. |
+
 ## Community submissions
 
 Some of the best ideas will come from people's own lives, the kind a researcher would never think of. Visitors can submit an idea in a sentence or two, and you turn it into a full page.
