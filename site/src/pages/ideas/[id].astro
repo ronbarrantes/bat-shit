@@ -154,6 +154,11 @@ const day = (date: Date) => date.toISOString().slice(0, 10);
   article {
     max-width: 42rem;
   }
+  article :global(img) {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
   article :global(blockquote) {
     margin: 0;
     padding: 0.6rem 1rem;
