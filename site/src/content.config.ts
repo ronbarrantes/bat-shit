@@ -15,6 +15,7 @@ export const CODING = ["none", "some", "a-lot"] as const;
 export const COSTS = ["under-1k", "1k-10k", "10k-100k", "over-100k"] as const;
 export const TIME = ["nights-weekends", "part-time", "full-time"] as const;
 export const FIRST_DOLLAR = ["weeks", "months", "year-plus"] as const;
+export const TEST_STATUS = ["queued", "testing", "working", "killed"] as const;
 
 const score = z.number().int().min(1).max(5);
 
@@ -45,6 +46,14 @@ const ideas = defineCollection({
     added: z.coerce.date(),
     updated: z.coerce.date(),
     sources: z.array(z.string().url()).default([]),
+    // Ron's ranked shortlist (1 = best fit). Ideas without it stay in the full library.
+    shortlist: z
+      .object({
+        rank: z.number().int().min(1).max(20),
+        why: z.string(),
+        test: z.enum(TEST_STATUS).default("queued"),
+      })
+      .optional(),
   }),
 });
 

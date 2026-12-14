@@ -25,6 +25,10 @@ sources:
   - https://blog.duolingo.com/video-call
   - https://census.gov/library/stories/2022/12/languages-we-speak-in-united-states.html
   - https://www.census.gov/newsroom/press-releases/2025/2017-2021-acs-language-use-tables.html?stream=top
+shortlist:
+  rank: 16
+  why: "Builds on ingles-with-me, which you already started."
+  test: queued
 ---
 
 ## The idea

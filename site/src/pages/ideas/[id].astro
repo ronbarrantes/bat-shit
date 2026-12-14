@@ -33,9 +33,16 @@ const day = (date: Date) => date.toISOString().slice(0, 10);
 ---
 
 <Base title={`${d.title} · bat-shit`} description={d.oneLiner}>
-  <p><a href="/">← All ideas</a></p>
+  <p><a href={d.shortlist ? "/" : "/library/"}>{d.shortlist ? "← Top 20" : "← Full library"}</a></p>
   <h1>{d.title}</h1>
   <p class="lead">{d.oneLiner}</p>
+  {
+    d.shortlist && (
+      <p class="fit">
+        <strong>#{d.shortlist.rank} on my top 20.</strong> {d.shortlist.why}
+      </p>
+    )
+  }
 
   <div class="tags">
     {d.patterns.map((p) => <span class="chip">{p}</span>)}
@@ -102,6 +109,12 @@ const day = (date: Date) => date.toISOString().slice(0, 10);
     color: var(--quiet);
     font-size: 1.1rem;
     max-width: 42rem;
+  }
+  .fit {
+    max-width: 42rem;
+    padding: 0.6rem 1rem;
+    border-left: 3px solid var(--accent);
+    background: var(--panel);
   }
   .tags {
     display: flex;

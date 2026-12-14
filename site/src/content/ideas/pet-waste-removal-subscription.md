@@ -26,6 +26,10 @@ sources:
   - https://nbcchicago.com/news/business/money-report/how-this-37-year-old-grew-her-side-hustle-into-a-business-bringing-in-over-200000-a-year-without-a-college-degree/3622787
   - https://www.aol.com/news/earn-30k-just-scoop-dog-145436298.html
   - https://www.epa.gov/system/files/documents/2023-01/bmp-pet-waste-management.pdf
+shortlist:
+  rank: 18
+  why: "The wildcard: highest proof and ease in the library, no skills needed, recurring revenue from day one."
+  test: queued
 ---
 
 ## The idea

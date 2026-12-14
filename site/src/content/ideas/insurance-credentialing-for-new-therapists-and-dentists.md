@@ -26,6 +26,10 @@ sources:
   - https://www.supanote.ai/blog/best-credentialing-services-for-mental-health-providers
   - https://adanews.ada.org/new-dentist/2026/june/credentialing-101-what-new-dentists-need-to-know
   - https://www.dentalclaimsupport.com/blog/dcs-dental-credentialing-cost
+shortlist:
+  rank: 4
+  why: "Strong proof and big tickets. It's document chasing with forms, the same muscle as your bookkeeper work."
+  test: queued
 ---
 
 ## The idea

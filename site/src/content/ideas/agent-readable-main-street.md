@@ -19,6 +19,10 @@ submittedBy: ""
 added: 2026-12-12
 updated: 2026-12-12
 sources: []
+shortlist:
+  rank: 7
+  why: "Uses your agent know-how on local businesses. It's early, which makes it a cheap way to practice selling an AI service."
+  test: queued
 ---
 
 > Raw brainstorm, not yet researched. Duet should research this one and add sources before it counts as a full idea.

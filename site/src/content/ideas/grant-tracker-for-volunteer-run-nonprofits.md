@@ -26,6 +26,10 @@ sources:
   - https://candid.org/pricing
   - https://www.airtable.com/templates/nonprofit-grant-tracker/expwzMEi50HFbV7TN
   - https://community.aam-us.org/question/help-looking-for-grant-management-programssoftware
+shortlist:
+  rank: 14
+  why: "Deadline and document chasing for volunteer groups. A cheap tool and an easy one to build."
+  test: queued
 ---
 
 ## The idea

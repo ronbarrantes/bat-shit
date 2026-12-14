@@ -31,6 +31,10 @@ sources:
   - https://documentedny.com/2022/06/17/indigenous-languages-interpreters-court-immigrants/
   - https://aila.motaword.com/blog/uscis-deny-without-rfe-certified-translation-accuracy
   - https://www.bls.gov/ooh/media-and-communication/interpreters-and-translators.htm
+shortlist:
+  rank: 12
+  why: "Small, fast jobs if you translate well, and law offices send repeat work."
+  test: queued
 ---
 
 ## The idea

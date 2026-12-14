@@ -1,16 +1,45 @@
 # Idea library: brief for Duet
 
-Dec 12, 2026 · @Ron Barrantes
+Dec 12, 2026 · updated Dec 14, 2026 · @Ron Barrantes
 
 ## Purpose and audience
 
-You are building a public library of business ideas that anyone can browse for a nugget of inspiration. A visitor should leave with an idea they understand: what it is, why it's good, who it serves and how to start.
+**The focus changed on Dec 14, 2026.** The library is now for one reader: Ron. He is a solo developer who wants his first dollar from a small business of his own, and wants to practice selling. The fastest route there is depth on a few ideas, not more ideas.
 
-The reader is a smart friend, not a developer. Some readers code, most don't. Some want a side hustle, some want to build a company with a team. Write every idea so a curious non-technical person can follow it.
+The homepage now shows **Ron's top 20**: ideas marked with a `shortlist` field at the top of the file, ranked 1 to 20. The other ideas stay in the full library at /library/. They are not deleted, just not front and center.
 
-The library is not for any one person. Never tilt ideas toward a particular founder's skills, location or taste. Cast a wide net, describe each idea honestly, and let the reader's filters do the narrowing.
+**Do not add new ideas** unless Ron asks for them. Your job is to make the top 20 ready to act on, starting from rank 1.
 
-**Your role: researcher and writer only.** Like an article writer, you create and update idea files, plus their charts and images, in `site/src/content/ideas/` and nothing else. Never change the website's code, design, settings or dependencies, and never edit this brief. If something about the site or the brief seems wrong, say so in your daily log instead. Write the log in your commit message.
+Write for Ron: plain English, money up front, no jargon. The first ask is the scariest part, so make every next step small, concrete and copy-paste ready.
+
+**Your role: researcher and writer only.** You update idea files, plus their charts and images, in `site/src/content/ideas/` and nothing else. Never change the website's code, design, settings or dependencies, and never edit this brief. Never change the `shortlist` rank or test status; Ron sets those. If something about the site or the brief seems wrong, say so in your daily log instead. Write the log in your commit message.
+
+## Think like Hormozi
+
+Ron likes Alex Hormozi's way of thinking, so build every kit with his frameworks (from $100M Offers and $100M Leads). Use the ideas, in your own words; don't quote him at length.
+
+- **The value equation.** An offer is worth more when the dream outcome is bigger and the buyer believes it will happen, and worth less the longer it takes and the more effort it costs them. Every offer should promise a specific result, make it believable (proof, a guarantee), make it fast, and make it effortless for the buyer ("you do nothing, I handle it").
+- **Make the offer hard to say no to.** Remove risk with a guarantee ("if I don't collect at least X, you don't pay"). Price on the value of the result, not on Ron's hours.
+- **The Core Four.** There are four ways to get leads: warm outreach (people you know), cold outreach (people you don't), posting content, and paid ads. Start with warm outreach, because it's free and the yes rate is highest. Move to cold outreach after that.
+- **Ask for referrals by default.** The warm message asks "do you know anyone who…?" rather than "do you want to buy?" It's less scary to send, and it still gets buyers.
+- **Volume negates luck.** Results come from doing enough of the actions. Give a daily number of outreach messages, small at first and rising each day.
+- **More, better, new.** When something isn't working, first do more of it, then do it better, and only then try something new. Kill criteria should follow this order.
+- **Learning is a change in behavior.** After each test, write down what Ron will do differently next time.
+
+## The first-$100 kit
+
+Every top-20 idea needs a section called `## First $100 kit`, placed right after `## The idea`. An idea isn't done until it has all six parts:
+
+1. **The offer.** One sentence with a specific result, a price and a guarantee, built with the value equation. Make it small enough to say yes to without thinking (usually $20 to $200). Example: "I'll get this month's missing receipts from 10 of your clients in 7 days for $150. If I don't get at least 7, you pay nothing."
+2. **Who to ask first.** Warm outreach first: friends, past coworkers, family, local groups. Then specific communities for cold outreach, named and linked (the actual subreddit, Facebook group or directory).
+3. **The messages.** A warm referral message ("do you know anyone who…?") and a direct message to a buyer, each copy-paste ready and under 80 words.
+4. **Mom Test questions.** Five questions about the buyer's real past behavior, not about the idea. Note what strong and weak answers sound like.
+5. **A 5-day plan.** One action per day, each under 30 minutes, with a message count that rises each day (for example 3, 5, 10, 10, 15). Day 1 is always something Ron can do in 15 minutes.
+6. **Kill criteria.** A number and a deadline that follow more, better, new. For example: "Fewer than 2 replies from 20 messages: send 20 more. Still under 2: rewrite the offer. Still under 2 after 60 messages: move to the next idea."
+
+Keep the kit short enough to read on a phone. The research sections below it stay, as backup for the kit.
+
+_The next sections (what makes an idea worth adding, where to look, patterns) apply only when Ron asks for new ideas._
 
 ## What makes an idea worth adding
 
@@ -134,17 +163,15 @@ Protect the money and the owner's time:
 
 ## Daily routine
 
-Run once a day. Depth beats volume: two well-researched ideas are worth more than ten thin ones.
+Run once a day. Depth beats volume: one idea made truly ready to start is worth more than ten new ones.
 
-1. **Read the library first.** List the existing ideas so you don't repeat one.
-2. **Pick today's lenses.** One or two from Where to look, different from yesterday's.
-3. **Hunt.** Search the sources for signals through those lenses.
-4. **Write up to three new ideas.** Only ones that pass the quality bar.
-5. **Update one older idea.** Add new evidence, fix dead links, adjust scores, or mark it dead if the opportunity closed.
-6. **Handle submissions.** Research any community-submitted ideas waiting in the queue.
-7. **Leave a short log.** What you searched, what you added or updated, and anything promising to dig into next time.
+1. **Pick the idea.** The highest-ranked top-20 idea that has no `## First $100 kit` yet. If all have one, go to step 4.
+2. **Check it still holds up.** Confirm prices, competitors and sources are current. Fix dead links.
+3. **Write the kit.** All six parts, from the first-$100 kit section, using Think like Hormozi.
+4. **Deepen an idea Ron is testing.** For any idea whose shortlist test is `testing`, look for better channels, sharper offers or objections to prepare for, and add them under `## Notes for the test`.
+5. **Leave a short log.** Which idea you worked on, what you changed, and anything Ron should know.
 
-**Duplicates:** if an idea is close to an existing one, update that idea instead of adding a new page. Two ideas are the same if they serve the same people with the same solution. The same solution for different people is a separate idea; link the two.
+Do not change ideas outside the top 20, except to fix a broken file.
 
 ## Where and how to save ideas
 
@@ -258,5 +285,6 @@ Use these exact spellings at the top of each idea file. A misspelled value stops
 | author | duet, claude, community, human |
 | added, updated | dates as YYYY-MM-DD |
 | sources | full web addresses starting with https:// |
+| shortlist | set by Ron only: rank (1 to 20), why (one sentence), test (queued, testing, working, killed) |
 
 Ideas marked `status: raw` are brainstorms without research. When you have time, research one, add sources, and change it to `researched`.

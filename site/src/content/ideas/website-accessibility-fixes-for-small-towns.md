@@ -29,6 +29,10 @@ sources:
   - https://www.stlouisfed.org/publications/regional-economist/2024/march/local-governments-us-number-type
   - https://ftc.gov/news-events/news/press-releases/2025/04/ftc-approves-final-order-requiring-accessibe-pay-1-million
   - https://www.audioeye.com/pricing/
+shortlist:
+  rank: 8
+  why: "Pure developer work with a legal deadline behind it. Buyers are slow, but they have to act."
+  test: queued
 ---
 
 ## The idea

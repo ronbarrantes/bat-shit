@@ -19,6 +19,10 @@ submittedBy: ""
 added: 2026-12-12
 updated: 2026-12-12
 sources: []
+shortlist:
+  rank: 2
+  why: "Same CPA-firm buyers as your AI-setup plan, and the season starts in February, so the window to pitch is right now."
+  test: queued
 ---
 
 > Raw brainstorm, not yet researched. Duet should research this one and add sources before it counts as a full idea.

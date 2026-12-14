@@ -27,6 +27,10 @@ sources:
   - https://blog.zeitview.com/drones_ias_and_tpas
   - https://www.capterra.com/p/175004/EagleView-Roofing/pricing/
   - https://www.engadget.com/big-tech/us-bans-new-foreign-made-drones-and-components-053201854.html
+shortlist:
+  rank: 11
+  why: "Turns the FPV hobby into B2B income. Needs a Part 107 license, but roofers and adjusters pay per roof."
+  test: queued
 ---
 
 ## The idea

@@ -26,6 +26,10 @@ sources:
   - https://www.snapdocs.com/resource-center/blog/2025-notary-scheduling-benchmarks
   - https://www.nationalnotary.org/notary-bulletin/blog/2026/08/how-notary-laws-have-changed-and-grown-in-the-past-25-years
   - https://forum.notarycafe.com/t/what-is-the-average-fee-for-a-refinance/42457/35
+shortlist:
+  rank: 9
+  why: "Top proof in the library and under $1k to start. It's paperwork work, and title companies are a steady repeat buyer."
+  test: queued
 ---
 
 ## The idea

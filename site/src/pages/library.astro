@@ -1,0 +1,175 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { LABELS, label } from "../lib/labels";
+
+const ideas = (await getCollection("ideas"))
+  .filter((i) => i.data.status !== "dead")
+  .sort((a, b) => b.data.updated.getTime() - a.data.updated.getTime());
+
+// Single-choice filters shown as dropdowns. Each matches a data-* attribute on the cards.
+const filters = [
+  { key: "kind", name: "Kind" },
+  { key: "form", name: "Form" },
+  { key: "whoPays", name: "Who pays" },
+  { key: "teamSize", name: "Team" },
+  { key: "coding", name: "Coding" },
+  { key: "startupCost", name: "Startup cost" },
+  { key: "timeCommitment", name: "Time" },
+];
+---
+
+<Base title="Full library · bat-shit">
+  <p><a href="/">← Top 20</a></p>
+  <h1>The full library</h1>
+  <p class="lead">
+    Boring, brand new and completely bananas business ideas, each with why it might work, who it serves and how to
+    start. Filter down to what fits you.
+  </p>
+
+  <form id="filters" class="filters" onsubmit="return false">
+    <input id="q" type="search" placeholder="Search ideas…" aria-label="Search ideas" />
+    {
+      filters.map((f) => (
+        <select data-filter={f.key} aria-label={f.name}>
+          <option value="">{f.name}: any</option>
+          {Object.entries(LABELS[f.key]).map(([value, text]) => (
+            <option value={value}>{text}</option>
+          ))}
+        </select>
+      ))
+    }
+  </form>
+
+  <p id="count" class="count">{ideas.length} ideas</p>
+
+  <ul class="grid">
+    {
+      ideas.map((idea) => {
+        const d = idea.data;
+        return (
+          <li
+            class="card"
+            data-kind={d.kind}
+            data-form={d.form}
+            data-who-pays={d.whoPays.join(" ")}
+            data-team-size={d.teamSize}
+            data-coding={d.coding}
+            data-startup-cost={d.startupCost}
+            data-time-commitment={d.timeCommitment}
+            data-text={`${d.title} ${d.oneLiner} ${d.tags.join(" ")} ${d.patterns.join(" ")}`.toLowerCase()}
+          >
+            <a href={`/ideas/${idea.id}/`}>
+              <span class="chip">{label("kind", d.kind)}</span>
+              {d.shortlist && <span class="chip top">Top 20 · #{d.shortlist.rank}</span>}
+              <h2>{d.title}</h2>
+              <p>{d.oneLiner}</p>
+              <p class="meta">
+                {label("teamSize", d.teamSize)} · {label("coding", d.coding)} · {label("startupCost", d.startupCost)}
+              </p>
+              <p class="meta">
+                Opportunity {d.scores.opportunity}/5 · Proof {d.scores.proof}/5 · Crazy {"🦇".repeat(d.scores.crazy)}
+              </p>
+            </a>
+          </li>
+        );
+      })
+    }
+  </ul>
+  <p id="empty" class="empty" hidden>No ideas match those filters yet.</p>
+</Base>
+
+<script>
+  const form = document.getElementById("filters")!;
+  const q = document.getElementById("q") as HTMLInputElement;
+  const selects = [...form.querySelectorAll<HTMLSelectElement>("select[data-filter]")];
+  const cards = [...document.querySelectorAll<HTMLElement>(".card")];
+  const count = document.getElementById("count")!;
+  const empty = document.getElementById("empty")!;
+
+  // data-filter="whoPays" matches the dataset key "whoPays" (data-who-pays).
+  function apply() {
+    const words = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    let shown = 0;
+    for (const card of cards) {
+      const ok =
+        selects.every((s) => !s.value || (card.dataset[s.dataset.filter!] ?? "").split(" ").includes(s.value)) &&
+        words.every((w) => (card.dataset.text ?? "").includes(w));
+      card.hidden = !ok;
+      if (ok) shown++;
+    }
+    count.textContent = `${shown} idea${shown === 1 ? "" : "s"}`;
+    empty.hidden = shown > 0;
+  }
+  form.addEventListener("input", apply);
+</script>
+
+<style>
+  h1 {
+    font-size: clamp(1.8rem, 5vw, 2.6rem);
+    margin: 0.5rem 0;
+  }
+  .lead {
+    color: var(--quiet);
+    max-width: 40rem;
+  }
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 1.5rem 0 0.5rem;
+  }
+  .filters input,
+  .filters select {
+    background: var(--panel);
+    color: var(--text);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 0.5rem 0.65rem;
+    font: inherit;
+    font-size: 0.9rem;
+  }
+  .filters input {
+    flex: 1 1 14rem;
+  }
+  .count,
+  .empty {
+    color: var(--quiet);
+    font-size: 0.9rem;
+  }
+  .grid {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+    gap: 1rem;
+  }
+  .card a {
+    display: block;
+    height: 100%;
+    padding: 1rem 1.1rem;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    color: var(--text);
+    text-decoration: none;
+  }
+  .card a:hover {
+    border-color: var(--accent);
+  }
+  .card h2 {
+    font-size: 1.1rem;
+    margin: 0.6rem 0 0.3rem;
+  }
+  .card p {
+    margin: 0.3rem 0;
+  }
+  .chip.top {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+  .meta {
+    color: var(--quiet);
+    font-size: 0.82rem;
+  }
+</style>

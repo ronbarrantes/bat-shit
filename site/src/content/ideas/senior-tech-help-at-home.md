@@ -28,6 +28,10 @@ sources:
   - https://cyberseniors.org/?p=14695
   - https://www.aarp.org/membership/benefits/tech/senior-planet
   - https://www.thumbtack.com/p/tech-support-prices?browse_view=0
+shortlist:
+  rank: 10
+  why: "The lowest-fear first dollar on the list: a $40 visit sold to friends' parents."
+  test: queued
 ---
 
 ## The idea

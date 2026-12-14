@@ -28,6 +28,10 @@ sources:
   - https://www.biggerpockets.com/forums/80/topics/1274715-validation-request-is-automated-lease-vendor-asset-tracking-actually-useful
   - https://www.bls.gov/ooh/management/property-real-estate-and-community-association-managers.htm
   - https://www.buildium.com/blog/top-property-management-organizations
+shortlist:
+  rank: 5
+  why: "The same chase engine pointed at a different buyer: collecting insurance certificates from contractors instead of receipts from clients."
+  test: queued
 ---
 
 ## The idea

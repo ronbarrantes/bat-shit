@@ -25,6 +25,10 @@ sources:
   - https://www.cintas.com/docs/default-source/investor-relations/income-statements/q1-fy27-income-statement.pdf
   - https://www.cintas.com/about/newsroom/details/news/2026/09/22/cintas-corporation-announces-fiscal-2027-first-quarter-results
   - https://advocacy.sba.gov/wp-content/uploads/2025/06/United_States_2025-State-Profile.pdf
+shortlist:
+  rank: 19
+  why: "A boring recurring route with strong proof. Sells to the same small businesses you'll be calling anyway."
+  test: queued
 ---
 
 ## The idea

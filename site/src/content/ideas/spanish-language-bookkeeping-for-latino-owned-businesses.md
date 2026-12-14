@@ -28,6 +28,10 @@ sources:
   - https://quickbooks.intuit.com/r/small-business-data/hispanic-business-owners-2026/
   - https://www.irs.gov/spanishforms
   - https://catalyst-cpa.com/es/contabilidad/
+shortlist:
+  rank: 6
+  why: "Bookkeeper lane plus Spanish. You could partner with a bookkeeper and handle the clients and the chasing."
+  test: queued
 ---
 
 ## The idea

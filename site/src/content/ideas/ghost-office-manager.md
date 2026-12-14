@@ -19,6 +19,10 @@ submittedBy: ""
 added: 2026-12-12
 updated: 2026-12-12
 sources: []
+shortlist:
+  rank: 3
+  why: "The AI-assistant setup service in productized form: you set up the agents, sell it monthly, and a human checks the work."
+  test: queued
 ---
 
 > Raw brainstorm, not yet researched. Duet should research this one and add sources before it counts as a full idea.

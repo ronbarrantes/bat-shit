@@ -27,6 +27,10 @@ sources:
   - https://www.g2.com/products/tiplo-pay/pricing
   - https://www.7shifts.com/resources/templates/tip-pooling-calculator/
   - https://restaurant.org/research-and-media/media/press-releases/persistent-cost-increases-and-enduring-demand-will-shape-the-restaurant-industry-in-2026/
+shortlist:
+  rank: 17
+  why: "Money math for small businesses with strong proof. It's close to bookkeeping and a solo build."
+  test: queued
 ---
 
 ## The idea

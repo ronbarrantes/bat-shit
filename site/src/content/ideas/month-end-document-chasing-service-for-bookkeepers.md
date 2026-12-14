@@ -29,6 +29,10 @@ sources:
   - https://taxdome.com/pricing
   - https://wingassistant.com/virtual-assistant-for-accountants/
   - https://www.bls.gov/ooh/office-and-administrative-support/bookkeeping-accounting-and-auditing-clerks.htm
+shortlist:
+  rank: 1
+  why: "Your current focus. Bookkeepers are your lane, you know the problem cold, and the first test is a $150 job you do by hand."
+  test: testing
 ---
 
 ## The idea

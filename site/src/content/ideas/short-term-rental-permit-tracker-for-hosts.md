@@ -30,6 +30,10 @@ sources:
   - https://www.biggerpockets.com/forums/517/topics/1281391-how-are-you-guys-tracking-permit-renewals-and-tot-changes-across-multiple-cities
   - https://www.avalara.com/mylodgetax/en/index.html
   - https://www.hostaway.com/blog/short-term-rental-software-multiple-cities/
+shortlist:
+  rank: 13
+  why: "Deadline and document tracking again, as a small tool you could build solo."
+  test: queued
 ---
 
 ## The idea

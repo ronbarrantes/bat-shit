@@ -28,6 +28,10 @@ sources:
   - https://neighbor.com/Los-Angeles--California--truck-storage
   - https://property.truckparkingclub.com/warehouse
   - https://www.ttnews.com/articles/private-truck-parking
+shortlist:
+  rank: 20
+  why: "A marketplace that can run itself once lots are signed up. A good low-touch candidate."
+  test: queued
 ---
 
 ## The idea

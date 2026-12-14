@@ -25,6 +25,10 @@ sources:
   - https://www.dol.ny.gov/freelance-isnt-free-act
   - https://dol.ny.gov/freelance-worker-agreement
   - https://spellbook.com/pricing
+shortlist:
+  rank: 15
+  why: "A developer-built tool that sells to freelancers like you, so you are the first customer."
+  test: queued
 ---
 
 ## The idea
